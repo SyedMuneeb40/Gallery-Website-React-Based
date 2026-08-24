@@ -1,0 +1,58 @@
+*{
+    box-sizing: border-box;
+}
+
+.imageCardContainer{
+    border: 2px black solid;
+    border-radius: 15px;
+    width: 300px;
+    height: 450px;
+    padding: 20px;
+    text-align: center;
+}
+
+.imageCardContainer img{
+    width: 250px;
+    height: 250px;
+}
+
+.title{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 22px;
+}
+
+.para{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+
+}
+
+.aurthorContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    text-align: start;
+    font-size: 13px;
+    gap: 10px;
+}
+
+.galleryContainer{
+    width: 100%;
+    height: max-content;
+    padding: 50px;
+}
+
+.galleryheading{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+
+.galleryFlexContainer{
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+}

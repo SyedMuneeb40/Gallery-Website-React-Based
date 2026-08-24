@@ -1,0 +1,33 @@
+.container{
+    width: 100%;
+    padding: 10px 50px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid black;
+    gap: 10px;
+}
+
+.headings{
+    font-family: cursive;
+    font-size: 20px;
+    margin: 0px;
+}
+
+
+@media all and (max-width:800px){
+
+.container{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.headings{
+    font-size: 16px;
+}
+
+}
