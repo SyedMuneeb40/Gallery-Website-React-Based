@@ -1,16 +1,28 @@
-# React + Vite
+# 🎨 Da Vinci Gallery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A multi-page React web application created to practice component composition, state flow, layout structuring, and modern CSS styling. 
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 🚀 Key Features
 
-## React Compiler
+* **Modular Architecture**: Built using functional React components (Navbar, Header, Biography Sections, Image Gallery, Card items).
+* **Responsive Layout**: Designed with custom CSS for clean typography, container alignment, and image framing.
+* **Navigation Header**: Embedded header component with navigation links (**Home**, **Contact**, **About**, **Gallery**).
+* **Dynamic Gallery View**: Interactive card layout displaying curated visual components with rounded border frames.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+### 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Frontend**: React (JSX, Functional Components)
+* **Styling**: Pure CSS3 / Custom CSS Modules
+* **Tooling**: Node.js, npm / Vite (or Create React App)
+
+---
+
+### 💻 Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/SyedMuneeb40/Gallery-Website-React-Based.git](https://github.com/your-username/da-vinci-gallery.git)
